@@ -1,0 +1,16 @@
+{
+  "name": "kesik",
+  "version": "1.0.0",
+  "description": "Kesik: 2-4 kişilik, nesneleri istenen yüzdede kesme oyunu",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
